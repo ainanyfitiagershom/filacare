@@ -35,10 +35,11 @@ const Perks = () => {
 
         {/* Champ commentaire */}
         <textarea
-          placeholder="Ajoutez un commentaire (facultatif)..."
-          className="w-full bg-dark_grey border border-white/20 rounded-lg p-4 text-white mb-6 focus:ring-2 focus:ring-primary outline-none"
-          rows="3"
-        ></textarea>
+  placeholder="Ajoutez un commentaire (facultatif)..."
+  className="w-full bg-dark_grey border border-white/20 rounded-lg p-4 text-white mb-6 focus:ring-2 focus:ring-primary outline-none"
+  rows={3}   // ✅ number, pas "3"
+/>
+
 
         {/* Bouton envoyer */}
         <button className="bg-primary hover:bg-transparent hover:text-primary border border-primary py-3 px-8 rounded-lg text-18 font-medium text-darkmode transition">
